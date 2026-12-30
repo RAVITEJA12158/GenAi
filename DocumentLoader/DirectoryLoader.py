@@ -1,0 +1,2 @@
+from langchain_community.docuemnt_loaders import DirectoryLoader,PyPDFLoader,TextLoader
+loader=DirectoryLoader("C:/Users/tsnvr/OneDrive/Desktop/GenAi/GenAi/DocumentLoader",glob="**/*.txt",loader_cls=TextLoader )
